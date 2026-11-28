@@ -23,10 +23,10 @@
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "DIAMOND",
-      "rank": "I",
-      "leaguePoints": 14,
+      "rank": "II",
+      "leaguePoints": 94,
       "wins": 754,
-      "losses": 715
+      "losses": 716
     }
   },
   "꼬우새연#KR1": {
@@ -138,9 +138,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "IV",
-      "leaguePoints": 50,
-      "wins": 10,
-      "losses": 13
+      "leaguePoints": 70,
+      "wins": 11,
+      "losses": 14
     }
   }
 }
