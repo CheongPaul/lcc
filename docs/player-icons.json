@@ -19,14 +19,14 @@
   },
   "가 타 카#1997": {
     "profileIconId": 5630,
-    "summonerLevel": 467,
+    "summonerLevel": 468,
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "DIAMOND",
       "rank": "II",
-      "leaguePoints": 69,
+      "leaguePoints": 49,
       "wins": 755,
-      "losses": 718
+      "losses": 719
     }
   },
   "꼬우새연#KR1": {
@@ -48,9 +48,9 @@
     "soloQueue": {
       "tier": "GOLD",
       "rank": "I",
-      "leaguePoints": 50,
+      "leaguePoints": 6,
       "wins": 238,
-      "losses": 234
+      "losses": 236
     }
   },
   "마잘토브#MAZAL": {
@@ -60,9 +60,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "II",
-      "leaguePoints": 53,
+      "leaguePoints": 32,
       "wins": 209,
-      "losses": 208
+      "losses": 209
     }
   },
   "루카리오파동탄#KR1": {
