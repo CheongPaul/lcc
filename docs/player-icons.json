@@ -13,7 +13,7 @@
   },
   "waitaminuteboy#KR1": {
     "profileIconId": 1295,
-    "summonerLevel": 251,
+    "summonerLevel": 252,
     "image": "images/player-icons/6e8413051f1e928d.png",
     "soloQueue": null
   },
@@ -36,9 +36,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 50,
-      "wins": 270,
-      "losses": 265
+      "leaguePoints": 37,
+      "wins": 273,
+      "losses": 269
     }
   },
   "나임우냐#KR1": {
@@ -47,10 +47,10 @@
     "image": "images/player-icons/fefbb28ce76fafb7.png",
     "soloQueue": {
       "tier": "GOLD",
-      "rank": "I",
-      "leaguePoints": 6,
+      "rank": "II",
+      "leaguePoints": 84,
       "wins": 238,
-      "losses": 236
+      "losses": 237
     }
   },
   "마잘토브#MAZAL": {
