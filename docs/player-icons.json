@@ -31,7 +31,7 @@
   },
   "꼬우새연#KR1": {
     "profileIconId": 4655,
-    "summonerLevel": 381,
+    "summonerLevel": 382,
     "image": "images/player-icons/223459704a704112.png",
     "soloQueue": {
       "tier": "EMERALD",
@@ -48,9 +48,9 @@
     "soloQueue": {
       "tier": "GOLD",
       "rank": "II",
-      "leaguePoints": 78,
+      "leaguePoints": 56,
       "wins": 239,
-      "losses": 238
+      "losses": 239
     }
   },
   "마잘토브#MAZAL": {
@@ -133,7 +133,7 @@
   },
   "절불이라능#뎁마뎁마": {
     "profileIconId": 5959,
-    "summonerLevel": 517,
+    "summonerLevel": 518,
     "image": "images/player-icons/ed3b7fa967009952.png",
     "soloQueue": {
       "tier": "EMERALD",
