@@ -101,10 +101,10 @@
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
-      "rank": "I",
-      "leaguePoints": 2,
-      "wins": 206,
-      "losses": 188
+      "rank": "II",
+      "leaguePoints": 59,
+      "wins": 208,
+      "losses": 192
     }
   },
   "Rainlight#4416": {
@@ -138,9 +138,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "IV",
-      "leaguePoints": 60,
-      "wins": 11,
-      "losses": 15
+      "leaguePoints": 77,
+      "wins": 13,
+      "losses": 19
     }
   }
 }
