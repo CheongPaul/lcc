@@ -1,7 +1,7 @@
 {
   "Saudade#00001": {
     "profileIconId": 4802,
-    "summonerLevel": 65,
+    "summonerLevel": 66,
     "image": "images/player-icons/1925f942a690f49d.png",
     "soloQueue": {
       "tier": "SILVER",
@@ -48,9 +48,9 @@
     "soloQueue": {
       "tier": "GOLD",
       "rank": "II",
-      "leaguePoints": 56,
+      "leaguePoints": 33,
       "wins": 239,
-      "losses": 239
+      "losses": 240
     }
   },
   "마잘토브#MAZAL": {
@@ -85,7 +85,7 @@
   },
   "이거진짜#KRI": {
     "profileIconId": 6841,
-    "summonerLevel": 506,
+    "summonerLevel": 507,
     "image": "images/player-icons/778fc34d7005b6a7.png",
     "soloQueue": {
       "tier": "PLATINUM",
