@@ -13,7 +13,7 @@
   },
   "waitaminuteboy#KR1": {
     "profileIconId": 1295,
-    "summonerLevel": 252,
+    "summonerLevel": 253,
     "image": "images/player-icons/6e8413051f1e928d.png",
     "soloQueue": null
   },
@@ -47,22 +47,22 @@
     "image": "images/player-icons/fefbb28ce76fafb7.png",
     "soloQueue": {
       "tier": "GOLD",
-      "rank": "II",
-      "leaguePoints": 10,
+      "rank": "III",
+      "leaguePoints": 87,
       "wins": 239,
-      "losses": 241
+      "losses": 242
     }
   },
   "마잘토브#MAZAL": {
     "profileIconId": 5635,
-    "summonerLevel": 468,
+    "summonerLevel": 469,
     "image": "images/player-icons/d55a1b32fed01052.png",
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 49,
-      "wins": 209,
-      "losses": 213
+      "leaguePoints": 65,
+      "wins": 212,
+      "losses": 215
     }
   },
   "루카리오파동탄#KR1": {
@@ -73,7 +73,7 @@
   },
   "여행자27#KR1": {
     "profileIconId": 7170,
-    "summonerLevel": 172,
+    "summonerLevel": 173,
     "image": "images/player-icons/540583d450b0c51a.png",
     "soloQueue": {
       "tier": "GOLD",
