@@ -19,14 +19,14 @@
   },
   "가 타 카#1997": {
     "profileIconId": 5630,
-    "summonerLevel": 468,
+    "summonerLevel": 469,
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "DIAMOND",
       "rank": "II",
-      "leaguePoints": 29,
-      "wins": 755,
-      "losses": 720
+      "leaguePoints": 47,
+      "wins": 758,
+      "losses": 723
     }
   },
   "꼬우새연#KR1": {
@@ -85,7 +85,7 @@
   },
   "이거진짜#KRI": {
     "profileIconId": 6841,
-    "summonerLevel": 507,
+    "summonerLevel": 508,
     "image": "images/player-icons/778fc34d7005b6a7.png",
     "soloQueue": {
       "tier": "PLATINUM",
