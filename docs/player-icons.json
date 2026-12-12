@@ -23,10 +23,10 @@
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "DIAMOND",
-      "rank": "II",
-      "leaguePoints": 47,
-      "wins": 758,
-      "losses": 723
+      "rank": "I",
+      "leaguePoints": 43,
+      "wins": 763,
+      "losses": 724
     }
   },
   "꼬우새연#KR1": {
@@ -36,9 +36,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 37,
-      "wins": 273,
-      "losses": 269
+      "leaguePoints": 21,
+      "wins": 274,
+      "losses": 272
     }
   },
   "나임우냐#KR1": {
@@ -60,9 +60,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 65,
+      "leaguePoints": 2,
       "wins": 212,
-      "losses": 215
+      "losses": 218
     }
   },
   "루카리오파동탄#KR1": {
@@ -90,14 +90,14 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 23,
-      "wins": 261,
+      "leaguePoints": 75,
+      "wins": 264,
       "losses": 263
     }
   },
   "힝구리포로롱#KR1": {
     "profileIconId": 6860,
-    "summonerLevel": 404,
+    "summonerLevel": 405,
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
