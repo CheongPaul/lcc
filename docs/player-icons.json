@@ -19,19 +19,19 @@
   },
   "가 타 카#1997": {
     "profileIconId": 5630,
-    "summonerLevel": 469,
+    "summonerLevel": 470,
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "DIAMOND",
       "rank": "I",
-      "leaguePoints": 43,
-      "wins": 763,
-      "losses": 724
+      "leaguePoints": 18,
+      "wins": 765,
+      "losses": 727
     }
   },
   "꼬우새연#KR1": {
     "profileIconId": 4655,
-    "summonerLevel": 383,
+    "summonerLevel": 384,
     "image": "images/player-icons/223459704a704112.png",
     "soloQueue": {
       "tier": "EMERALD",
@@ -48,9 +48,9 @@
     "soloQueue": {
       "tier": "GOLD",
       "rank": "III",
-      "leaguePoints": 87,
-      "wins": 239,
-      "losses": 242
+      "leaguePoints": 81,
+      "wins": 240,
+      "losses": 243
     }
   },
   "마잘토브#MAZAL": {
@@ -60,8 +60,8 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 2,
-      "wins": 212,
+      "leaguePoints": 21,
+      "wins": 213,
       "losses": 218
     }
   },
@@ -102,9 +102,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "II",
-      "leaguePoints": 59,
-      "wins": 208,
-      "losses": 192
+      "leaguePoints": 78,
+      "wins": 210,
+      "losses": 193
     }
   },
   "Rainlight#4416": {
