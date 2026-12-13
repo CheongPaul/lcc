@@ -24,9 +24,9 @@
     "soloQueue": {
       "tier": "DIAMOND",
       "rank": "I",
-      "leaguePoints": 18,
-      "wins": 765,
-      "losses": 727
+      "leaguePoints": 90,
+      "wins": 769,
+      "losses": 728
     }
   },
   "꼬우새연#KR1": {
@@ -133,13 +133,13 @@
   },
   "절불이라능#뎁마뎁마": {
     "profileIconId": 5959,
-    "summonerLevel": 519,
+    "summonerLevel": 520,
     "image": "images/player-icons/ed3b7fa967009952.png",
     "soloQueue": {
       "tier": "EMERALD",
-      "rank": "IV",
-      "leaguePoints": 77,
-      "wins": 13,
+      "rank": "III",
+      "leaguePoints": 33,
+      "wins": 15,
       "losses": 19
     }
   }
