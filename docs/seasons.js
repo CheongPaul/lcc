@@ -11,6 +11,7 @@ document.documentElement.dataset.season = seasonKey;
 seasonURL.searchParams.set('season',seasonKey);
 history.replaceState(null,'',seasonURL);
 const LCC_PLAYER_ALIASES = {
+  'YORU':'YORU#요루장인',
   'Hip to be Square#Fore':'가 타 카#1997',
   'ŚANDIPEN#평 화':'이거진짜#KRI',
   '제육볶아온나#테토남':'마잘토브#MAZAL',
