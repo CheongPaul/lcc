@@ -142,5 +142,28 @@
       "wins": 15,
       "losses": 21
     }
+  },
+  "YORU#요루장인": {
+    "profileIconId": 6935,
+    "summonerLevel": 103,
+    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon6935.jpg",
+    "soloQueue": {
+      "tier": "BRONZE",
+      "rank": "IV",
+      "leaguePoints": 0,
+      "wins": 16,
+      "losses": 28
+    }
+  },
+  "은호엄마#사라짐": {
+    "profileIconId": 7332,
+    "image": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7332.png",
+    "soloQueue": {
+      "tier": "GOLD",
+      "rank": "II",
+      "leaguePoints": 85,
+      "wins": 118,
+      "losses": 138
+    }
   }
 }
