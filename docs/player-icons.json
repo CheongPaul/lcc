@@ -165,5 +165,22 @@
       "wins": 118,
       "losses": 138
     }
+  },
+  "쭈녕의 호흡#KR1": {
+    "profileIconId": 22,
+    "summonerLevel": 334,
+    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon22.jpg",
+    "soloQueue": {
+      "tier": "SILVER",
+      "rank": "II",
+      "leaguePoints": 51,
+      "wins": 49,
+      "losses": 56
+    }
+  },
+  "유연한남탓사고하지않기#WIN": {
+    "profileIconId": 907,
+    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon907.jpg",
+    "soloQueue": null
   }
 }
