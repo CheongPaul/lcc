@@ -24,9 +24,9 @@
     "soloQueue": {
       "tier": "DIAMOND",
       "rank": "I",
-      "leaguePoints": 90,
-      "wins": 769,
-      "losses": 728
+      "leaguePoints": 43,
+      "wins": 770,
+      "losses": 731
     }
   },
   "꼬우새연#KR1": {
@@ -60,9 +60,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 21,
+      "leaguePoints": 0,
       "wins": 213,
-      "losses": 218
+      "losses": 219
     }
   },
   "루카리오파동탄#KR1": {
@@ -138,9 +138,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 33,
+      "leaguePoints": 8,
       "wins": 15,
-      "losses": 19
+      "losses": 21
     }
   }
 }
