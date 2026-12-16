@@ -67,7 +67,7 @@
   },
   "루카리오파동탄#KR1": {
     "profileIconId": 7091,
-    "summonerLevel": 76,
+    "summonerLevel": 77,
     "image": "images/player-icons/5198e27a06842008.png",
     "soloQueue": null
   },
@@ -185,9 +185,9 @@
     "image": "images/player-icons/e240d99683b255aa.png",
     "soloQueue": {
       "tier": "BRONZE",
-      "rank": "III",
-      "leaguePoints": 85,
-      "wins": 15,
+      "rank": "II",
+      "leaguePoints": 13,
+      "wins": 16,
       "losses": 27
     }
   }
