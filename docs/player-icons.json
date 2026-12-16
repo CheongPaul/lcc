@@ -6,8 +6,8 @@
     "soloQueue": {
       "tier": "SILVER",
       "rank": "I",
-      "leaguePoints": 54,
-      "wins": 55,
+      "leaguePoints": 75,
+      "wins": 56,
       "losses": 63
     }
   },
@@ -55,7 +55,7 @@
   },
   "마잘토브#MAZAL": {
     "profileIconId": 5635,
-    "summonerLevel": 469,
+    "summonerLevel": 470,
     "image": "images/player-icons/d55a1b32fed01052.png",
     "soloQueue": {
       "tier": "EMERALD",
@@ -97,7 +97,7 @@
   },
   "힝구리포로롱#KR1": {
     "profileIconId": 6860,
-    "summonerLevel": 405,
+    "summonerLevel": 406,
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
