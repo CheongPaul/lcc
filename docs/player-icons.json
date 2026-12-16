@@ -60,8 +60,8 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "III",
-      "leaguePoints": 0,
-      "wins": 213,
+      "leaguePoints": 19,
+      "wins": 214,
       "losses": 219
     }
   },
@@ -146,30 +146,31 @@
   "YORU#요루장인": {
     "profileIconId": 6935,
     "summonerLevel": 103,
-    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon6935.jpg",
+    "image": "images/player-icons/47013304ba522eab.png",
     "soloQueue": {
       "tier": "BRONZE",
       "rank": "IV",
-      "leaguePoints": 0,
-      "wins": 16,
+      "leaguePoints": 14,
+      "wins": 17,
       "losses": 28
     }
   },
   "은호엄마#사라짐": {
     "profileIconId": 7332,
-    "image": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/profileicon/7332.png",
+    "summonerLevel": 519,
+    "image": "images/player-icons/27f5032c12e18e3d.png",
     "soloQueue": {
       "tier": "GOLD",
       "rank": "II",
-      "leaguePoints": 85,
-      "wins": 118,
-      "losses": 138
+      "leaguePoints": 20,
+      "wins": 122,
+      "losses": 146
     }
   },
   "쭈녕의 호흡#KR1": {
     "profileIconId": 22,
-    "summonerLevel": 334,
-    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon22.jpg",
+    "summonerLevel": 335,
+    "image": "images/player-icons/b960f6834e3b0c81.png",
     "soloQueue": {
       "tier": "SILVER",
       "rank": "II",
@@ -180,7 +181,8 @@
   },
   "유연한남탓사고하지않기#WIN": {
     "profileIconId": 907,
-    "image": "https://opgg-static.akamaized.net/meta/images/profile_icons/profileIcon907.jpg",
+    "summonerLevel": 55,
+    "image": "images/player-icons/e240d99683b255aa.png",
     "soloQueue": {
       "tier": "BRONZE",
       "rank": "III",
