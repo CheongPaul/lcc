@@ -43,7 +43,7 @@
   },
   "나임우냐#KR1": {
     "profileIconId": 1591,
-    "summonerLevel": 282,
+    "summonerLevel": 283,
     "image": "images/player-icons/fefbb28ce76fafb7.png",
     "soloQueue": {
       "tier": "GOLD",
@@ -85,7 +85,7 @@
   },
   "이거진짜#KRI": {
     "profileIconId": 6841,
-    "summonerLevel": 508,
+    "summonerLevel": 509,
     "image": "images/player-icons/778fc34d7005b6a7.png",
     "soloQueue": {
       "tier": "PLATINUM",
@@ -186,9 +186,9 @@
     "soloQueue": {
       "tier": "BRONZE",
       "rank": "II",
-      "leaguePoints": 13,
+      "leaguePoints": 1,
       "wins": 16,
-      "losses": 27
+      "losses": 28
     }
   }
 }
