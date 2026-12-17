@@ -90,21 +90,21 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 75,
-      "wins": 264,
-      "losses": 263
+      "leaguePoints": 67,
+      "wins": 266,
+      "losses": 265
     }
   },
   "힝구리포로롱#KR1": {
     "profileIconId": 6860,
-    "summonerLevel": 406,
+    "summonerLevel": 407,
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "II",
       "leaguePoints": 78,
-      "wins": 210,
-      "losses": 193
+      "wins": 212,
+      "losses": 195
     }
   },
   "Rainlight#4416": {
