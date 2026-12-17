@@ -24,9 +24,9 @@
     "soloQueue": {
       "tier": "MASTER",
       "rank": "I",
-      "leaguePoints": 11,
+      "leaguePoints": 0,
       "wins": 777,
-      "losses": 734
+      "losses": 735
     }
   },
   "꼬우새연#KR1": {
@@ -150,8 +150,8 @@
     "soloQueue": {
       "tier": "BRONZE",
       "rank": "IV",
-      "leaguePoints": 14,
-      "wins": 17,
+      "leaguePoints": 33,
+      "wins": 18,
       "losses": 28
     }
   },
