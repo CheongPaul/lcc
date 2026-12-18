@@ -169,13 +169,13 @@
   },
   "쭈녕의 호흡#KR1": {
     "profileIconId": 22,
-    "summonerLevel": 335,
+    "summonerLevel": 336,
     "image": "images/player-icons/b960f6834e3b0c81.png",
     "soloQueue": {
       "tier": "SILVER",
       "rank": "II",
-      "leaguePoints": 51,
-      "wins": 49,
+      "leaguePoints": 72,
+      "wins": 50,
       "losses": 56
     }
   },
