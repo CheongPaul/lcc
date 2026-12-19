@@ -24,8 +24,8 @@
     "soloQueue": {
       "tier": "MASTER",
       "rank": "I",
-      "leaguePoints": 0,
-      "wins": 778,
+      "leaguePoints": 18,
+      "wins": 779,
       "losses": 736
     }
   },
@@ -145,14 +145,14 @@
   },
   "YORU#요루장인": {
     "profileIconId": 6935,
-    "summonerLevel": 103,
+    "summonerLevel": 104,
     "image": "images/player-icons/47013304ba522eab.png",
     "soloQueue": {
       "tier": "BRONZE",
       "rank": "IV",
-      "leaguePoints": 33,
+      "leaguePoints": 12,
       "wins": 18,
-      "losses": 28
+      "losses": 29
     }
   },
   "은호엄마#사라짐": {
