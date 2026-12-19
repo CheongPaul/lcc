@@ -24,3 +24,8 @@ aside{overflow-y:auto}
 .tm-odds b{font-size:clamp(20px,3vw,36px)}.tm-track{height:10px;border-radius:8px;overflow:hidden;background:var(--red);margin-top:12px}.tm-track div{background:var(--blue);height:100%}
 .tm-results details{line-height:1.7;color:#b9c5cf;margin-top:12px}.tm-results summary{cursor:pointer;color:var(--lime)}
 @media(max-width:620px){.tm-grid{grid-template-columns:minmax(0,1fr) 49px minmax(0,1fr);gap:5px}.tm-slot,.tm-head{padding:6px}.tm-head{font-size:16px}.tm-head span,.tm-meta span:last-child,.tm-lane{font-size:11px}#tm select{padding:10px 2px;font-size:13px}.tm-meta{gap:4px}.tm-meta span:last-child{width:100%}.tm-results{padding:10px}.tm-stat,.tm-odds{font-size:12px}#tm .tm-tools button{flex:1 1 43%;padding:10px 3px;font-size:13px}}
+.tm-guide{color:#bccad6;line-height:1.6;font-size:14px}
+.tm-duel{margin:5px 0;font-size:14px;color:#bac7d1;white-space:nowrap}
+.tm-blue{color:var(--blue)}.tm-red{color:var(--red)}
+#tm .tm-meta span:last-child{line-height:1.5;overflow-wrap:anywhere}
+@media(max-width:620px){.tm-duel{font-size:12px}.tm-guide{font-size:13px}}
