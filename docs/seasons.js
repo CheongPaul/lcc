@@ -6,6 +6,220 @@ const LCC_SEASONS = {
 const seasonURL = new URL(location.href);
 const seasonKey = Object.hasOwn(LCC_SEASONS, seasonURL.searchParams.get('season')) ? seasonURL.searchParams.get('season') : '26-27';
 const activeSeason = LCC_SEASONS[seasonKey];
+// Administrative match decisions are separate from normal live/snapshot data.
+const LCC_VOID_MATCHES = {'26-27': {
+  "26121903": {
+    "reason": "Player disconnected / left the match",
+    "leaver": "waitaminuteboy#KR1",
+    "rows": [
+      {
+        "player": "가 타 카#1997",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Vex",
+        "lane": "Mid",
+        "kills": 1,
+        "deaths": 1,
+        "assists": 0,
+        "damage": 1692,
+        "cs": 44,
+        "gold": 2179,
+        "vision": 3,
+        "firstBlood": 0,
+        "cc": 3,
+        "team": 1,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "Saudade#00001",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Ambessa",
+        "lane": "Top",
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0,
+        "damage": 1934,
+        "cs": 34,
+        "gold": 1748,
+        "vision": 3,
+        "firstBlood": 0,
+        "cc": 0,
+        "team": 1,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "꼬우새연#KR1",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Kayn",
+        "lane": "Jungle",
+        "kills": 0,
+        "deaths": 1,
+        "assists": 0,
+        "damage": 949,
+        "cs": 41,
+        "gold": 2049,
+        "vision": 1,
+        "firstBlood": 0,
+        "cc": 1,
+        "team": 1,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "이거진짜#KRI",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Varus",
+        "lane": "ADC",
+        "kills": 1,
+        "deaths": 2,
+        "assists": 0,
+        "damage": 1574,
+        "cs": 35,
+        "gold": 2073,
+        "vision": 4,
+        "firstBlood": 0,
+        "cc": 2,
+        "team": 1,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "Rainlight#4416",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Xerath",
+        "lane": "Support",
+        "kills": 0,
+        "deaths": 1,
+        "assists": 1,
+        "damage": 1693,
+        "cs": 5,
+        "gold": 1618,
+        "vision": 1,
+        "firstBlood": 0,
+        "cc": 7,
+        "team": 1,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "waitaminuteboy#KR1",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Sion",
+        "lane": "Top",
+        "kills": 0,
+        "deaths": 0,
+        "assists": 0,
+        "damage": 630,
+        "cs": 13,
+        "gold": 1361,
+        "vision": 0,
+        "firstBlood": 0,
+        "cc": 2,
+        "team": 2,
+        "void": true,
+        "forfeit": true,
+        "win": null
+      },
+      {
+        "player": "나임우냐#KR1",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Vi",
+        "lane": "Jungle",
+        "kills": 2,
+        "deaths": 0,
+        "assists": 0,
+        "damage": 1836,
+        "cs": 40,
+        "gold": 2676,
+        "vision": 6,
+        "firstBlood": 0,
+        "cc": 5,
+        "team": 2,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "루카리오파동탄#KR1",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Smolder",
+        "lane": "Mid",
+        "kills": 0,
+        "deaths": 1,
+        "assists": 0,
+        "damage": 504,
+        "cs": 37,
+        "gold": 1806,
+        "vision": 0,
+        "firstBlood": 0,
+        "cc": 0,
+        "team": 2,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "절불이라능#뎁마뎁마",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Kai'Sa",
+        "lane": "ADC",
+        "kills": 3,
+        "deaths": 1,
+        "assists": 0,
+        "damage": 2467,
+        "cs": 45,
+        "gold": 3003,
+        "vision": 0,
+        "firstBlood": 1,
+        "cc": 0,
+        "team": 2,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      },
+      {
+        "player": "여행자27#KR1",
+        "match": "26121903",
+        "seconds": 362,
+        "champion": "Blitzcrank",
+        "lane": "Support",
+        "kills": 0,
+        "deaths": 0,
+        "assists": 4,
+        "damage": 1005,
+        "cs": 9,
+        "gold": 2069,
+        "vision": 1,
+        "firstBlood": 0,
+        "cc": 7,
+        "team": 2,
+        "void": true,
+        "forfeit": false,
+        "win": null
+      }
+    ]
+  }
+}};
+const voidMatches = () => LCC_VOID_MATCHES[seasonKey] || {};
+const voidMatch = id => voidMatches()[String(id)];
+const voidRecords = () => Object.values(voidMatches()).flatMap(m=>m.rows);
+const forfeits = name => voidRecords().filter(r=>r.forfeit&&r.player===name);
+
 // Apply before styles paint so archive links never flash the current season theme.
 document.documentElement.dataset.season = seasonKey;
 seasonURL.searchParams.set('season',seasonKey);
@@ -24,7 +238,7 @@ const isProfileOnly = name => (activeSeason.profileOnly || []).includes(canonica
 const rankedRecords = records => records.filter(r => !isProfileOnly(r.player));
 function normalizeSeasonData(value) {
   if(value.season !== activeSeason.year) throw new Error('Season data mismatch');
-  return {...value, ratings:Object.fromEntries(Object.entries(value.ratings || {}).filter(([name])=>!activeSeason.excluded.includes(name)).map(([name,rank])=>[canonicalPlayer(name),rank])), rows:value.rows.filter(row=>!activeSeason.excluded.includes(row.player)).map(row=>({...row,player:canonicalPlayer(row.player),cc:activeSeason.hasCC?row.cc:null}))};
+  return {...value, ratings:Object.fromEntries(Object.entries(value.ratings || {}).filter(([name])=>!activeSeason.excluded.includes(name)).map(([name,rank])=>[canonicalPlayer(name),rank])), rows:value.rows.filter(row=>!voidMatch(row.match)&&!activeSeason.excluded.includes(row.player)).map(row=>({...row,player:canonicalPlayer(row.player),cc:activeSeason.hasCC?row.cc:null}))};
 }
 function updateSeasonContext() {
   const [page='overview', raw=''] = location.hash.slice(1).split('/');

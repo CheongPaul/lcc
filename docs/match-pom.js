@@ -31,6 +31,7 @@
   }
 
   function decorateMatchPage(matchId) {
+    if(voidMatch(matchId)) return;
     const scoreByPlayer = matchGamePowerScores(matchId);
     const pom = typeof pomWinnerForMatch === 'function' ? pomWinnerForMatch(matchId) : null;
     const pomPlayer = pom?.player || pom?.record?.player || null;

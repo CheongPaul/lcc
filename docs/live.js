@@ -30,7 +30,7 @@ function parsePlayerSheet(table,player){
  const result=[],pending=new Set();
  for(const cells of sheetRecords(table)){
   const id=cells['Match ID']?.v;if(id===null||id===undefined||id==='')continue;
-  const match=String(id),seconds=sheetSeconds(cells['Game Time']);
+  const match=String(id);if(voidMatch(match))continue;const seconds=sheetSeconds(cells['Game Time']);
   if(!activeSeason.completeMatches&&Object.values(fields).every(label=>cells[label]?.v==null||cells[label]?.v==='')&&!cells.Champion?.v)continue;
   const row={player:canonicalPlayer(player),match,seconds,cc:null,champion:cells.Champion?.v,lane:cells.Lane?.v};
   for(const [key,label] of Object.entries(fields)){const value=cells[label]?.v;row[key]=value===null||value===undefined||value===''?null:Number(value)}
