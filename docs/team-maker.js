@@ -60,14 +60,30 @@
    }
  }
  function commit(a,msg='',focus=''){
-   undo=slots.slice();slots=a;
+   const old=slots;undo=slots.slice();slots=a;
    try{localStorage.setItem(key,JSON.stringify(slots))}catch{}
-   draw(msg);if(focus)document.getElementById(focus)?.focus({preventScroll:true})
+   draw(msg);
+   if(!window.matchMedia?.('(prefers-reduced-motion: reduce)')?.matches){
+     document.querySelectorAll('#tm [data-place]').forEach(el=>{
+       const idx=+el.dataset.place,from=old.indexOf(slots[idx]);
+       if(!slots[idx]||from<0||from===idx)return;
+       const prev=document.querySelector('#tm [data-place="'+from+'"]');if(!prev)return;
+       const x=prev.getBoundingClientRect(),y=el.getBoundingClientRect();
+       el.animate?.([{transform:'translate('+(x.left-y.left)+'px,'+(x.top-y.top)+'px)',opacity:.45},{transform:'none',opacity:1}],{duration:360,easing:'ease-out'});
+     });
+   }
+   if(focus)document.getElementById(focus)?.focus({preventScroll:true})
+ }
+ function edge(i){
+   const j=i%5;if(!slots[j]||!slots[j+5])return false;
+   const a=slots.slice();swap(a,j);
+   const swing=estimate(slots)-estimate(a);
+   return i<5?swing>.05:swing<-.05;
  }
  function slot(i){
    const p=roster.get(slots[i]),label=team(i>=5)+' '+lane(i);
    const opts=[...roster.values()].filter(x=>x===p||!slots.includes(x.name)).sort((a,b)=>Number(b.lane===lanes[i%5])-Number(a.lane===lanes[i%5])||b.power-a.power);
-   return `<div class="tm-slot ${i<5?'blue':'red'}"><select id="tm-${i}" aria-label="${label}" data-slot="${i}"><option value="">${p?t('Remove player','선수 빼기'):t('+ Add player','+ 선수 추가')}</option>${opts.map(x=>`<option value="${esc(x.name)}" ${x===p?'selected':''}>${esc(x.name.split('#')[0])}${x===p?'':' · '+x.lane+' · '+n(x.power,1)}</option>`).join('')}</select>${p?`<div class="tm-meta">${powerTierBadge(p.power)} <b>${n(p.power,1)}</b> <span>${roleLabel(p.name,i)}</span></div>`:''}</div>`
+   return `<div class="tm-slot ${i<5?'blue':'red'} ${p?'filled':''}" data-place="${i}" draggable="${!!p}">${p?leagueArt(mainChampion(p.list)?.name):''}<select id="tm-${i}" aria-label="${label}" data-slot="${i}"><option value="">${p?t('Remove player','선수 빼기'):t('+ Add player','+ 선수 추가')}</option>${opts.map(x=>`<option value="${esc(x.name)}" ${x===p?'selected':''}>${esc(x.name.split('#')[0])}${x===p?'':' · '+x.lane+' · '+n(x.power,1)}</option>`).join('')}</select>${p?`<div class="tm-meta">${powerTierBadge(p.power)} <b>${n(p.power,1)}</b>${edge(i)?`<em>${t("Edge","우세")}</em>`:""} <span>${roleLabel(p.name,i)}</span></div>`:''}</div>`
  }
  function compare(gs){
    const diff=gap(slots),pct=Math.round(estimate(slots)*10)/10;
@@ -81,9 +97,15 @@
    const gs=groups(slots), count=slots.filter(Boolean).length, last=recent();
    const head=i=>`<div class="tm-head ${i?'red':'blue'}"><b>${team(i)}</b><span>${gs[i].length}/5 · ${t('Avg. power','평균 파워')} ${gs[i].length?n(mean(gs[i],'power'),1):'—'}</span></div>`;
    app.innerHTML=`<section id="tm" translate="no"><h1>${t('Team maker','팀 메이커')}</h1><div class="tm-tools"><button id="tm-last" ${last?'':'disabled'}>${t('Load last match','최근 경기 불러오기')}</button><button id="tm-auto" ${count===10?'':'disabled'}>${t('Auto-balance','자동 균형')}</button><button id="tm-undo" ${undo?'':'disabled'}>${t('Undo','되돌리기')}</button><button id="tm-clear" ${count?'':'disabled'}>${t('Reset','초기화')}</button></div>
-   <p class="tm-guide">${t('Each slot shows the player’s record in that role. Center numbers show wins against each other in that role, blue first.','선수 아래는 해당 포지션 승률과 전적, 가운데는 같은 포지션에서 맞붙은 경기의 승수예요. 블루가 왼쪽, 레드가 오른쪽이에요.')}</p><div class="tm-grid">${head(0)}<b class="tm-vs">VS</b>${head(1)}${lanes.map((_,i)=>slot(i)+`<div class="tm-lane">${lane(i)}${matchupLabel(i)}<button data-swap="${i}" id="tm-swap-${i}" aria-label="${lane(i)} ${t('swap','교환')}" ${slots[i]||slots[i+5]?'':'disabled'}>⇄</button></div>`+slot(i+5)).join('')}</div>
+   <p class="tm-guide">${t('Drag to swap. Edge marks the side favored in that slot by the estimate. Center numbers show wins against each other in that role, blue first.','카드를 드래그해 교환하세요. 우세는 해당 포지션의 예상 우위, 가운데 숫자는 두 선수의 맞대결 승수예요.')}</p><div class="tm-grid">${head(0)}<b class="tm-vs">VS</b>${head(1)}${lanes.map((_,i)=>slot(i)+`<div class="tm-lane">${lane(i)}${matchupLabel(i)}<button data-swap="${i}" id="tm-swap-${i}" aria-label="${lane(i)} ${t('swap','교환')}" ${slots[i]||slots[i+5]?'':'disabled'}>⇄</button></div>`+slot(i+5)).join('')}</div>
    <div class="tm-status" role="status">${msg|| (count===10?t('Season power 50% · Role win rate 30% · Head-to-head 20%','시즌 파워 50% · 포지션 승률 30% · 상대 전적 20%'):t('Fill all 10 slots to compare teams.','10명을 모두 배정하면 두 팀의 예상 승률과 지표를 비교할 수 있어요.'))}</div>${count===10?compare(gs):''}</section>`;
    const root=document.getElementById('tm');
+   let drag=null;
+   root.ondragstart=e=>{const el=e.target.closest('[data-place]');if(!el||!slots[el.dataset.place])return;drag=+el.dataset.place;e.dataTransfer.setData('text/plain',String(drag));e.dataTransfer.effectAllowed='move'};
+   root.ondragover=e=>{const el=e.target.closest('[data-place]');if(el&&drag!=null){e.preventDefault();el.classList.add('over')}};
+   root.ondragleave=e=>e.target.closest('[data-place]')?.classList.remove('over');
+   root.ondragend=()=>{drag=null;root.querySelectorAll('.over').forEach(el=>el.classList.remove('over'))};
+   root.ondrop=e=>{e.preventDefault();const el=e.target.closest('[data-place]');if(!el||drag==null)return;el.classList.remove('over');const j=+el.dataset.place;if(j===drag)return;const a=slots.slice();[a[j],a[drag]]=[a[drag],a[j]];commit(a)};
    root.onchange=e=>{const i=e.target.dataset.slot;if(i==null)return;const a=slots.slice();a[i]=e.target.value;commit(a,'','tm-'+i)};
    root.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;
      if(b.dataset.swap!=null){const a=slots.slice();swap(a,+b.dataset.swap);commit(a,'',b.id)}

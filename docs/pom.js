@@ -161,10 +161,6 @@
     baseOverview();
     const html = latestPomCard();
     if (!html) return;
-    const anchor = app.querySelector('.matchup-section') || app.querySelector('.note');
-    const bottom = app.querySelector('.bottomgrid');
-    if (anchor) anchor.insertAdjacentHTML('afterend', html);
-    else if (bottom) bottom.insertAdjacentHTML('beforebegin', html);
-    else app.insertAdjacentHTML('beforeend', html);
+    app.insertAdjacentHTML('afterbegin', html);
   };
 })();

@@ -6,6 +6,7 @@
   const gameTerms = window.LCC_KO_TERMS || {};
 
   const exact = new Map(Object.entries({
+ 'Season peak':'시즌 최고 파워','Best duo':'베스트 듀오','Most frequent lane rival':'최다 맞대결 라이벌','Last 5 · Game power':'최근 5경기 · 파워','Deathless wins':'무데스 승리','Champions with wins':'승리한 챔피언',
     'Team maker':'팀 메이커',
     'Power tiers':'파워 등급',
     'Power tier':'파워 등급',
