@@ -6,6 +6,7 @@
   const gameTerms = window.LCC_KO_TERMS || {};
 
   const exact = new Map(Object.entries({
+    'Terminated':'무효 경기',
     'Next match schedule alerts':'다음 경기 일정 알림 받기',
     'Schedule updates and reminders before the next match.':'일정 등록·변경 및 경기 시작 1시간 전 알림을 받습니다.',
     'Choose which notifications to receive on this device.':'이 기기에서 받을 알림을 각각 선택하세요.',
@@ -87,6 +88,8 @@
   }));
 
   const patterns = [
+    [/^(\d+) kills · Terminated$/, '$1킬 · 무효 경기'],
+    [/^(\d+) valid games · (\d+) terminated\. Open a match to see the full scoreboard\.$/, '정상 경기 $1회 · 무효 경기 $2회 · 경기를 선택하면 전체 스코어보드를 볼 수 있습니다.'],
     [/^Matchday (\d+) · Set (\d+)(.*)$/, '매치데이 $1 · $2세트$3'],
     [/^Matchday (\d+)$/, '매치데이 $1'],
     [/^Set (\d+)$/, '$1세트'],
