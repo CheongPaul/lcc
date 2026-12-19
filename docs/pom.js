@@ -161,6 +161,8 @@
     baseOverview();
     const html = latestPomCard();
     if (!html) return;
-    app.insertAdjacentHTML('afterbegin', html);
+    const rail=app.querySelector('.rail-block');
+    if(rail) rail.insertAdjacentHTML('beforebegin',html);
+    else app.insertAdjacentHTML('beforeend',html);
   };
 })();
