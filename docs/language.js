@@ -6,6 +6,9 @@
   const gameTerms = window.LCC_KO_TERMS || {};
 
   const exact = new Map(Object.entries({
+    'Power tiers':'파워 등급',
+    'Power tier':'파워 등급',
+    'Power tiers are based on season power scores, not solo queue rank. They update automatically as scores change.':'파워 등급은 솔로랭크 티어와 별개이며 시즌 파워 스코어에 따라 자동으로 갱신됩니다.',
     'Terminated':'무효 경기',
     'Next match schedule alerts':'다음 경기 일정 알림 받기',
     'Schedule updates and reminders before the next match.':'일정 등록·변경 및 경기 시작 1시간 전 알림을 받습니다.',

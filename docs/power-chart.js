@@ -18,7 +18,7 @@ function playerGamePower(name, records = rows) {
   });
 }
 function powerChartReadout(point) {
-  return `<a href="${link('match',point.match)}">${esc(matchLabel(point.match))} ↗</a><span>${point.played?'Played':'Did not play'}</span><span><span>Power score</span> <b>${n(point.current.score,1)}</b> ${scoreChangeBadge(point.scoreDelta)}</span><span><span>Season rank</span> <b>${point.current.rank==null?'—':'#'+point.current.rank}</b> ${point.current.rank==null?'—':rankChangeBadge(point.rankDelta)}</span>`;
+  return `<a href="${link('match',point.match)}">${esc(matchLabel(point.match))} ↗</a><span>${point.played?'Played':'Did not play'}</span><span><span>Power score</span> <b>${n(point.current.score,1)}</b> ${powerTierBadge(point.current.score)} ${scoreChangeBadge(point.scoreDelta)}</span><span><span>Season rank</span> <b>${point.current.rank==null?'—':'#'+point.current.rank}</b> ${point.current.rank==null?'—':rankChangeBadge(point.rankDelta)}</span>`;
 }
 function powerGameChart(name) {
   const points = playerGamePower(name);

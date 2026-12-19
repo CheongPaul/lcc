@@ -24,7 +24,7 @@ function closestMatchupMetrics(a,b){
 }
 function matchupPlayer(p,power){
   const main=mainChampion(p.list),id=main&&championArt[main.name];
-  return `<div class="matchup-player"><a class="matchup-name" href="${link('player',p.name)}">${esc(p.name.split('#')[0])}</a><strong class="matchup-power">${n(power.score,1)}<small>/ 100</small></strong><span class="tag">${p.games} <span>Games played</span></span>${main?`<a class="matchup-champion" href="${link('champion',main.name)}">${id?`<img src="images/champion-icons/${encodeURIComponent(id)}.png" width="42" height="42" alt="" loading="lazy">`:''}<span><small>Most-played champion</small><b>${esc(main.name)}</b></span></a>`:''}</div>`;
+  return `<div class="matchup-player"><a class="matchup-name" href="${link('player',p.name)}">${esc(p.name.split('#')[0])}</a><strong class="matchup-power">${n(power.score,1)}<small>/ 100</small> ${powerTierBadge(power.score)}</strong><span class="tag">${p.games} <span>Games played</span></span>${main?`<a class="matchup-champion" href="${link('champion',main.name)}">${id?`<img src="images/champion-icons/${encodeURIComponent(id)}.png" width="42" height="42" alt="" loading="lazy">`:''}<span><small>Most-played champion</small><b>${esc(main.name)}</b></span></a>`:''}</div>`;
 }
 function closestMatchupCard(){
   const match=closestSeasonMatchup();

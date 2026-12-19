@@ -2,3 +2,22 @@
 
 .power-profile{display:flex;align-items:center;gap:32px;flex-wrap:wrap;padding:20px 24px;margin:18px 0;background:var(--panel);border:1px solid var(--accent-line);border-radius:6px}.power-profile>div>span{display:block;font-size:11px;color:var(--muted)}.power-profile strong{display:block;color:var(--lime);font:700 32px "Barlow Condensed",sans-serif;margin-top:6px}.power-profile strong small{font:12px Inter,sans-serif;color:var(--muted)}
 @media(max-width:760px){.power-lane-icon{right:120px;top:22px;width:30px;height:30px}.power-score-line{gap:7px}.power-change{font-size:11px}}
+
+/* Power tier badges: separate from Riot solo-queue ranks. */
+.power-tier{display:inline-flex!important;align-items:center;justify-content:center;vertical-align:middle;white-space:nowrap;box-sizing:border-box;min-width:2.15em;padding:.28em .52em;border:1px solid var(--tier-border,#68717c);border-radius:5px;font:800 13px/1.05 Inter,system-ui,sans-serif!important;letter-spacing:.035em;color:var(--tier-text,#e0e5ec)!important;background:var(--tier-bg,#28313b);flex:none}
+.power-tier-sss{background:linear-gradient(112deg,#ff828a 0%,#ffc577 18%,#f9e87e 34%,#8fe7a6 51%,#8bd9fb 68%,#b9a5ff 83%,#f7a4de 100%);color:#20222c!important;border-color:#f6d6ff;box-shadow:0 0 9px #ccabff55,0 0 18px #80e6e82c}
+.power-tier-ss{--tier-bg:#312b51;--tier-border:#a99cf7;--tier-text:#ded8ff}
+.power-tier-s{--tier-bg:#513d14;--tier-border:#e5b958;--tier-text:#ffdd82}
+.power-tier-a{--tier-bg:#43265b;--tier-border:#bd8af4;--tier-text:#e5c4ff}
+.power-tier-b{--tier-bg:#203850;--tier-border:#689ed5;--tier-text:#b7dcff}
+.power-tier-c{--tier-bg:#233c31;--tier-border:#6bad88;--tier-text:#aeddbb}
+.power-tier-d{--tier-bg:#303740;--tier-border:#7f8b98;--tier-text:#c3cbd3}
+.power-tier-e{--tier-bg:#3b3129;--tier-border:#796650;--tier-text:#c3ab91}
+.power-tier-f{--tier-bg:#292527;--tier-border:#51464b;--tier-text:#9b8f94}
+.power-tier-score{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.power-score-line{flex-wrap:wrap;align-items:center}
+.power-tier-guide{margin:16px 0;padding:12px;border:1px solid var(--line);border-radius:6px}
+.power-tier-guide>span{font-weight:700;color:var(--lime)}
+.power-tier-bands{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.power-tier-band{display:inline-flex;align-items:center;gap:6px;padding:5px 8px;border:1px solid var(--line);border-radius:4px}
+.player-card-power{display:flex;gap:7px;align-items:center;flex-wrap:wrap;margin:8px 0}.player-card-power>span:first-child{font-size:12px;color:var(--muted)}.player-card-power>b{font-variant-numeric:tabular-nums;color:var(--lime)}
