@@ -6,6 +6,7 @@
   const gameTerms = window.LCC_KO_TERMS || {};
 
   const exact = new Map(Object.entries({
+    'Team maker':'팀 메이커',
     'Power tiers':'파워 등급',
     'Power tier':'파워 등급',
     'Power tiers are based on season power scores, not solo queue rank. They update automatically as scores change.':'파워 등급은 솔로랭크 티어와 별개이며 시즌 파워 스코어에 따라 자동으로 갱신됩니다.',
