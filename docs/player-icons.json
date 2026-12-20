@@ -31,14 +31,14 @@
   },
   "꼬우새연#KR1": {
     "profileIconId": 4655,
-    "summonerLevel": 384,
+    "summonerLevel": 385,
     "image": "images/player-icons/223459704a704112.png",
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "IV",
-      "leaguePoints": 81,
-      "wins": 274,
-      "losses": 274
+      "leaguePoints": 60,
+      "wins": 275,
+      "losses": 276
     }
   },
   "나임우냐#KR1": {
@@ -55,7 +55,7 @@
   },
   "마잘토브#MAZAL": {
     "profileIconId": 5635,
-    "summonerLevel": 470,
+    "summonerLevel": 471,
     "image": "images/player-icons/d55a1b32fed01052.png",
     "soloQueue": {
       "tier": "EMERALD",
@@ -90,9 +90,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 67,
-      "wins": 266,
-      "losses": 265
+      "leaguePoints": 41,
+      "wins": 267,
+      "losses": 267
     }
   },
   "힝구리포로롱#KR1": {
