@@ -19,13 +19,13 @@
   },
   "가 타 카#1997": {
     "profileIconId": 5630,
-    "summonerLevel": 471,
+    "summonerLevel": 472,
     "image": "images/player-icons/4686540361a1edcb.png",
     "soloQueue": {
       "tier": "MASTER",
       "rank": "I",
-      "leaguePoints": 54,
-      "wins": 781,
+      "leaguePoints": 73,
+      "wins": 782,
       "losses": 737
     }
   },
@@ -156,7 +156,7 @@
     }
   },
   "은호엄마#사라짐": {
-    "profileIconId": 7332,
+    "profileIconId": 3797,
     "summonerLevel": 519,
     "image": "images/player-icons/27f5032c12e18e3d.png",
     "soloQueue": {
