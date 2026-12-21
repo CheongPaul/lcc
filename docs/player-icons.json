@@ -73,7 +73,7 @@
   },
   "여행자27#KR1": {
     "profileIconId": 7170,
-    "summonerLevel": 173,
+    "summonerLevel": 174,
     "image": "images/player-icons/540583d450b0c51a.png",
     "soloQueue": {
       "tier": "GOLD",
@@ -102,9 +102,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "II",
-      "leaguePoints": 78,
-      "wins": 212,
-      "losses": 195
+      "leaguePoints": 76,
+      "wins": 213,
+      "losses": 196
     }
   },
   "Rainlight#4416": {
