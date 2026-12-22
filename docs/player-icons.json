@@ -59,10 +59,10 @@
     "image": "images/player-icons/d55a1b32fed01052.png",
     "soloQueue": {
       "tier": "EMERALD",
-      "rank": "III",
-      "leaguePoints": 19,
+      "rank": "IV",
+      "leaguePoints": 98,
       "wins": 214,
-      "losses": 219
+      "losses": 220
     }
   },
   "루카리오파동탄#KR1": {
@@ -102,9 +102,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "II",
-      "leaguePoints": 76,
+      "leaguePoints": 55,
       "wins": 213,
-      "losses": 196
+      "losses": 197
     }
   },
   "Rainlight#4416": {
