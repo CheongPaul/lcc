@@ -102,8 +102,8 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "II",
-      "leaguePoints": 55,
-      "wins": 213,
+      "leaguePoints": 74,
+      "wins": 214,
       "losses": 197
     }
   },
@@ -137,10 +137,10 @@
     "image": "images/player-icons/ed3b7fa967009952.png",
     "soloQueue": {
       "tier": "EMERALD",
-      "rank": "III",
-      "leaguePoints": 9,
+      "rank": "IV",
+      "leaguePoints": 75,
       "wins": 17,
-      "losses": 27
+      "losses": 29
     }
   },
   "YORU#요루장인": {
