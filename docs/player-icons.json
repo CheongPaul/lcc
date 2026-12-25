@@ -85,14 +85,14 @@
   },
   "이거진짜#KRI": {
     "profileIconId": 6841,
-    "summonerLevel": 510,
+    "summonerLevel": 511,
     "image": "images/player-icons/778fc34d7005b6a7.png",
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 73,
-      "wins": 270,
-      "losses": 268
+      "leaguePoints": 90,
+      "wins": 272,
+      "losses": 269
     }
   },
   "힝구리포로롱#KR1": {
@@ -101,9 +101,9 @@
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
-      "rank": "II",
-      "leaguePoints": 92,
-      "wins": 217,
+      "rank": "I",
+      "leaguePoints": 32,
+      "wins": 219,
       "losses": 199
     }
   },
