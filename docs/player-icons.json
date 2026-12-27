@@ -60,9 +60,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "IV",
-      "leaguePoints": 98,
-      "wins": 214,
-      "losses": 220
+      "leaguePoints": 96,
+      "wins": 215,
+      "losses": 221
     }
   },
   "루카리오파동탄#KR1": {
@@ -97,14 +97,14 @@
   },
   "힝구리포로롱#KR1": {
     "profileIconId": 6860,
-    "summonerLevel": 408,
+    "summonerLevel": 409,
     "image": "images/player-icons/d1e64abd639781c4.png",
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "I",
       "leaguePoints": 32,
-      "wins": 219,
-      "losses": 199
+      "wins": 220,
+      "losses": 200
     }
   },
   "Rainlight#4416": {
