@@ -85,13 +85,13 @@
   },
   "이거진짜#KRI": {
     "profileIconId": 6841,
-    "summonerLevel": 511,
+    "summonerLevel": 512,
     "image": "images/player-icons/778fc34d7005b6a7.png",
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 67,
-      "wins": 273,
+      "leaguePoints": 86,
+      "wins": 274,
       "losses": 271
     }
   },
