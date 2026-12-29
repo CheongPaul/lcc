@@ -48,9 +48,9 @@
     "soloQueue": {
       "tier": "GOLD",
       "rank": "II",
-      "leaguePoints": 34,
-      "wins": 243,
-      "losses": 243
+      "leaguePoints": 30,
+      "wins": 244,
+      "losses": 244
     }
   },
   "마잘토브#MAZAL": {
@@ -60,9 +60,9 @@
     "soloQueue": {
       "tier": "EMERALD",
       "rank": "IV",
-      "leaguePoints": 75,
-      "wins": 215,
-      "losses": 222
+      "leaguePoints": 69,
+      "wins": 216,
+      "losses": 223
     }
   },
   "루카리오파동탄#KR1": {
@@ -103,8 +103,8 @@
       "tier": "PLATINUM",
       "rank": "I",
       "leaguePoints": 12,
-      "wins": 220,
-      "losses": 201
+      "wins": 221,
+      "losses": 202
     }
   },
   "Rainlight#4416": {
