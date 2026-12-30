@@ -133,7 +133,7 @@
   },
   "절불이라능#뎁마뎁마": {
     "profileIconId": 5959,
-    "summonerLevel": 525,
+    "summonerLevel": 526,
     "image": "images/player-icons/ed3b7fa967009952.png",
     "soloQueue": {
       "tier": "EMERALD",
@@ -148,11 +148,11 @@
     "summonerLevel": 104,
     "image": "images/player-icons/47013304ba522eab.png",
     "soloQueue": {
-      "tier": "BRONZE",
-      "rank": "IV",
-      "leaguePoints": 0,
+      "tier": "IRON",
+      "rank": "I",
+      "leaguePoints": 50,
       "wins": 18,
-      "losses": 33
+      "losses": 34
     }
   },
   "은호엄마#사라짐": {
