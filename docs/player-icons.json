@@ -90,9 +90,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 65,
+      "leaguePoints": 44,
       "wins": 274,
-      "losses": 272
+      "losses": 273
     }
   },
   "힝구리포로롱#KR1": {
@@ -157,7 +157,7 @@
   },
   "은호엄마#사라짐": {
     "profileIconId": 3797,
-    "summonerLevel": 520,
+    "summonerLevel": 521,
     "image": "images/player-icons/27f5032c12e18e3d.png",
     "soloQueue": {
       "tier": "GOLD",
