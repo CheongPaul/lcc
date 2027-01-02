@@ -90,9 +90,9 @@
     "soloQueue": {
       "tier": "PLATINUM",
       "rank": "III",
-      "leaguePoints": 44,
+      "leaguePoints": 23,
       "wins": 274,
-      "losses": 273
+      "losses": 274
     }
   },
   "힝구리포로롱#KR1": {
@@ -181,7 +181,7 @@
   },
   "유연한남탓사고하지않기#WIN": {
     "profileIconId": 907,
-    "summonerLevel": 55,
+    "summonerLevel": 56,
     "image": "images/player-icons/e240d99683b255aa.png",
     "soloQueue": {
       "tier": "BRONZE",
